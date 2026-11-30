@@ -1,0 +1,11 @@
+{
+  "name": "PWA Outbox - Incidencias",
+  "short_name": "OutboxPWA",
+  "description": "Registro de incidencias con sincronización offline mediante IndexedDB y Background Sync.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0f766e",
+  "lang": "es"
+}
