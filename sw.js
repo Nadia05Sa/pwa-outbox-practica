@@ -1,7 +1,7 @@
 /* Service Worker: App Shell + Background Sync */
 importScripts('./db-helper.js');
 
-var CACHE_STATIC_NAME = 'static-outbox-v2';
+var CACHE_STATIC_NAME = 'static-outbox-v4';
 var STATIC_FILES = [
   './',
   './index.html',
